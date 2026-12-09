@@ -139,6 +139,10 @@ async function addProductToCart(productId, btn) {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
+    if (!isLoggedIn()) {
+    window.location.href = "signin.html";
+    return;
+  }
   fetchProducts();
 
   categoryBar.addEventListener("click", (e) => {

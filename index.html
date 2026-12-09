@@ -23,7 +23,7 @@
       </button>
 
       <div class="collapse navbar-collapse" id="mainNav">
-        <ul class="navbar-nav me-auto ms-lg-4">
+        <ul class="navbar-nav  ms-lg-4">
           <li class="nav-item">
             <a class="nav-link active" href="index.html">Products</a>
           </li>
@@ -32,7 +32,7 @@
           </li>
         </ul>
 
-        <div class="d-flex flex-wrap align-items-center gap-2 mt-3 mt-lg-0">
+        <div class="d-flex flex-wrap align-items-center gap-2 mt-3 mt-lg-0 ms-auto ">
           <span id="navUserName" class="small fw-semibold text-secondary me-1 nav-auth-only d-none"></span>
 
           <a href="cart.html" class="cart-nav-btn" aria-label="Open Cart">
@@ -68,7 +68,7 @@
           <div class="col-lg-5">
             <div class="hero-search position-relative">
               <i class="bi bi-search hero-search-icon"></i>
-              <input type="search" id="searchInput" class="form-control" placeholder="Search products by title or brand..." aria-label="Search products" />
+              <input type="search" id="searchInput" class="form-control" placeholder="Search products by title or brand" aria-label="Search products" />
             </div>
           </div>
         </div>
@@ -88,7 +88,7 @@
         <p class="text-secondary small mt-3 mb-0">Loading products...</p>
       </div>
 
-      <div id="productsError" class="alert alert-danger d-none align-items-center justify-content-between flex-wrap gap-2" role="alert">
+      <div id="productsError" class="alert alert-danger d-flex d-none align-items-center justify-content-between flex-wrap gap-2" role="alert">
         <span id="productsErrorText">Failed to load products.</span>
         <button id="retryProductsBtn" type="button" class="btn btn-sm btn-danger">Try Again</button>
       </div>
@@ -104,9 +104,7 @@
     </div>
   </main>
 
-  <footer class="site-footer py-3 text-center">
-    <div class="container">Looma Store</div>
-  </footer>
+ 
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="js/api.js"></script>

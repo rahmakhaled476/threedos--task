@@ -29,6 +29,3 @@ E-commerce web app built with HTML5, CSS3, Bootstrap 5, and Vanilla JavaScript u
 
 Open the folder with VS Code Live Server or run:
 
-```bash
-python -m http.server 8000
-```
